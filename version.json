@@ -5,7 +5,7 @@
   "buildNumber": 14123,
   "releaseNotes": "Downloads corrigidos no Android e Windows com retomada automática e reprodução offline, grande otimização de desempenho e fluidez (90/120Hz), modo vídeo no celular e correções no shuffle, sleep timer, podcasts e Fluxo Connect.",
   "forceUpdate": false,
-  "publishedAt": "2026-11-18T03:21:23.927530Z",
+  "publishedAt": "2026-12-05T15:26:25.654047Z",
   "packages": {
     "android": {
       "url": "https://github.com/Maicon501a/fluxo-releases/releases/latest/download/fluxo-release.apk",
@@ -13,11 +13,18 @@
       "sha256": "5e5d868dbf669c46b92cacb12b0097f9ae8844f1c96a6f1989be4b2870c1cb0c",
       "sizeBytes": 128929819,
       "contentType": "application/vnd.android.package-archive"
+    },
+    "windows": {
+      "url": "https://github.com/Maicon501a/fluxo-releases/releases/latest/download/fluxo-setup-windows.exe",
+      "fileName": "fluxo-setup-windows.exe",
+      "sha256": "600abe311c518484c2ca5ac0df72e2cf6d49997bfc516ab02b0e2404cfa8059f",
+      "sizeBytes": 76712881,
+      "contentType": "application/octet-stream"
     }
   },
   "signature": {
     "algorithm": "ed25519",
     "keyId": "fluxo-update-2026-04",
-    "value": "EoisqC5vnd58G+r47ehU/4bZNmwXRZ0P/Rha1fv1IO7CEjRxVG9WpQwI2BvRoeBoZMVRzGPP5R5L4I0hTV48Cw=="
+    "value": "P8W296GbOFOmcFjKcmAD1aH1w4Zfea/wcrwdJI0mJWBmDFJzT7QaV6VbfkviGsuhVSklcHmvZ3lhhcdPk9+lBg=="
   }
 }
