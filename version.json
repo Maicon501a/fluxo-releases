@@ -1,30 +1,30 @@
 {
   "schemaVersion": 2,
   "channel": "stable",
-  "version": "2.1.40",
-  "buildNumber": 14123,
-  "releaseNotes": "Downloads corrigidos no Android e Windows com retomada automática e reprodução offline, grande otimização de desempenho e fluidez (90/120Hz), modo vídeo no celular e correções no shuffle, sleep timer, podcasts e Fluxo Connect.",
+  "version": "2.1.41",
+  "buildNumber": 14124,
+  "releaseNotes": "Novo player para PC (capa fixa, controles de desktop, volume, atalhos de teclado e letra em tela cheia), Configurações e Offline redesenhados no PC e no celular, e Parecidas com setas e arrastar com o mouse.",
   "forceUpdate": false,
-  "publishedAt": "2026-12-05T15:26:25.654047Z",
+  "publishedAt": "2026-12-05T18:18:20.213655Z",
   "packages": {
     "android": {
       "url": "https://github.com/Maicon501a/fluxo-releases/releases/latest/download/fluxo-release.apk",
       "fileName": "app-release.apk",
-      "sha256": "5e5d868dbf669c46b92cacb12b0097f9ae8844f1c96a6f1989be4b2870c1cb0c",
-      "sizeBytes": 128929819,
+      "sha256": "810eda7696054ccab35dfc7977ce6663dce8a5fbf9da708dfaa638e7f930c00b",
+      "sizeBytes": 128946479,
       "contentType": "application/vnd.android.package-archive"
     },
     "windows": {
       "url": "https://github.com/Maicon501a/fluxo-releases/releases/latest/download/fluxo-setup-windows.exe",
       "fileName": "fluxo-setup-windows.exe",
-      "sha256": "600abe311c518484c2ca5ac0df72e2cf6d49997bfc516ab02b0e2404cfa8059f",
-      "sizeBytes": 76712881,
+      "sha256": "a65a87555e7473d7f9236c1daa3555ec008da12a8c1db403edbd2fa2c80ad689",
+      "sizeBytes": 51695423,
       "contentType": "application/octet-stream"
     }
   },
   "signature": {
     "algorithm": "ed25519",
     "keyId": "fluxo-update-2026-04",
-    "value": "P8W296GbOFOmcFjKcmAD1aH1w4Zfea/wcrwdJI0mJWBmDFJzT7QaV6VbfkviGsuhVSklcHmvZ3lhhcdPk9+lBg=="
+    "value": "AdsC192XTV+PevFd0x9VhmKaGW8iJzLEhe3Czxq6up6zC/aW8tN0zZRsfY2ai/PGcA42McApMJFwxyOM1DelDg=="
   }
 }
